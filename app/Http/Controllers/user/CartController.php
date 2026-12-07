@@ -115,19 +115,19 @@ class CartController extends Controller
 public function processCheckout()
 {
     $cart = Carts::with('items.sparepart')
-        ->where('user_id', Auth::user()->id)
+        ->where('user_id', Auth::id())
         ->where('status', 'active')
         ->first();
 
     if (!$cart || !$cart->items->count()) {
-
-        return back();
+        return response()->json([
+            'message' => 'Cart kosong'
+        ], 422);
     }
 
     $total = 0;
 
     foreach ($cart->items as $item) {
-
         $total += $item->qty * $item->price;
     }
 
@@ -137,38 +137,31 @@ public function processCheckout()
     Config::$isSanitized = true;
     Config::$is3ds = true;
 
-
     // SAVE SALES
     $sale = Sales::create([
-
-        'user_id' => Auth::user()->id,
-
+        'user_id' => Auth::id(),
         'total_parts' => $cart->items->sum('qty'),
-
         'total_price' => $total,
-
         'status' => 'pending'
     ]);
 
     $params = [
-
         'transaction_details' => [
-
             'order_id' => 'ORDER-'.$sale->id.'-'.time(),
-
             'gross_amount' => $total,
         ],
 
         'customer_details' => [
-
             'first_name' => Auth::user()->name,
-
             'email' => Auth::user()->email,
         ],
     ];
 
     $snapToken = Snap::getSnapToken($params);
 
-    return view('pages.user.checkout.payment', compact('snapToken'));
+    return response()->json([
+        'snapToken' => $snapToken
+    ]);
 }
+
 }

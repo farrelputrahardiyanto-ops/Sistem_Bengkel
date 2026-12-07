@@ -274,16 +274,21 @@
                         </div>
 
                         {{-- CHECKOUT --}}
-                        <a href="{{ route('checkout') }}"
-                            class="btn btn-warning w-100 checkout-btn">
+                        <form id="checkout-form">
+    @csrf
 
-                                <i class="bi bi-credit-card me-2"></i>
-                                 Checkout
+    <button type="submit"
+            id="checkout-btn"
+            class="btn btn-warning w-100 checkout-btn">
 
-                        </a>
+        <i class="bi bi-credit-card me-2"></i>
+        Bayar Sekarang
+
+    </button>
+</form>
 
                         <small class="text-muted d-block text-center mt-3">
-                            Secure checkout & fast processing
+                            Transaksi Aman & Cepat
                         </small>
 
                     </div>
@@ -327,5 +332,62 @@
     @endif
 
 </div>
+
+
+<script src="https://app.sandbox.midtrans.com/snap/snap.js"
+        data-client-key="{{ config('midtrans.client_key') }}">
+</script>
+
+<script>
+document.getElementById('checkout-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const button = document.getElementById('checkout-btn');
+
+    button.disabled = true;
+    button.innerText = 'Memproses...';
+
+    try {
+        const response = await fetch("{{ route('checkout.process') }}", {
+            method: 'POST',
+            headers: {
+                'X-CSRF-TOKEN': this.querySelector('[name="_token"]').value,
+                'Accept': 'application/json'
+            }
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.message || 'Checkout gagal');
+        }
+
+        snap.pay(data.snapToken, {
+            onSuccess: function(result) {
+                window.location.href = "{{ route('cart.index') }}";
+            },
+
+            onPending: function(result) {
+                window.location.href = "{{ route('cart.index') }}";
+            },
+
+            onError: function(result) {
+                alert('Pembayaran gagal');
+            },
+
+            onClose: function() {
+                button.disabled = false;
+                button.innerHTML = '<i class="bi bi-credit-card me-2"></i> Bayar Sekarang';
+            }
+        });
+
+    } catch (error) {
+        alert(error.message);
+        button.disabled = false;
+        button.innerHTML = '<i class="bi bi-credit-card me-2"></i> Bayar Sekarang';
+    }
+});
+</script>
+
 
 @endsection
