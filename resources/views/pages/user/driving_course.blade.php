@@ -223,8 +223,8 @@
                     <div class="package-image">
 
                         <img src="{{ asset($item->package_id == '1'
-                        ? 'driving_course/ac.jpg'
-                        : 'driving_course/non_ac.png')
+                        ? 'images/driving_course/ac.jpg'
+                        : 'images/driving_course/non_ac.jpg')
                          }}">
 
                     </div>
