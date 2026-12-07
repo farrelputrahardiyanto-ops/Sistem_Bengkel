@@ -531,8 +531,8 @@
 
                     <img src="{{ asset(
                         $package->ac_type == 'ac'
-                        ? 'driving_course/ac.jpg'
-                        : 'driving_course/non_ac.jpg'
+                        ? 'images/driving_course/ac.jpg'
+                        : 'images/driving_course/non_ac.jpg'
                     ) }}">
 
                     <p>{{ $package->ac_type }}</p>
