@@ -524,7 +524,7 @@
 
         <div class="col-lg-5 col-md-6">
 
-            <div class="card shadow package-card h-100">
+            <div class="card shadow package-card h-full">
 
                 {{-- IMAGE --}}
                 <div class="package-image">
