@@ -74,7 +74,7 @@ img:hover {
                     @csrf
                     <input type="hidden" name="sparepart_id" value="{{ $spareparts->id }}">
                     <button class="btn btn-outline-dark px-4">
-                        <i class="bi bi-cart"></i> Add to Cart
+                        <i class="bi bi-cart"></i> Tambahkan Ke Keranjang
                     </button>
                 </form>
             </div>

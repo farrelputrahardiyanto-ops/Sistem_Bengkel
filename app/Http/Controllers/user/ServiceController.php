@@ -21,7 +21,7 @@ class ServiceController extends Controller
             ->latest()
             ->get();
 
-        $models = CarModel::where('is_tutor_car', 1)->get();
+        $models = CarModel::latest()->get();
 
         return view('pages.user.servis.servis_car', compact('cars', 'models'));
     }

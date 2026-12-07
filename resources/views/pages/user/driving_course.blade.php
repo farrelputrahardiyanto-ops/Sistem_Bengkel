@@ -503,12 +503,11 @@
         <div class="container">
             <div class="hero-content">
                 <h1>
-                    Learn to Drive With Confidence
+                    Belajar Mengemudi dengan Percaya Diri
                 </h1>
 
                 <p class="mt-3">
-                    Professional driving lessons designed for safety,
-                    comfort, and real-world driving skills.
+                   Kursus mengemudi profesional yang dirancang untuk mengutamakan keamanan, kenyamanan, dan keterampilan berkendara di jalan raya.
                 </p>
             </div>
         </div>

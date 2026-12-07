@@ -18,7 +18,6 @@ class CarModel extends Model
         'model_year',
         'img',
         'transmission',
-        'is_tutor_car',
     ];
 
     public function brand()

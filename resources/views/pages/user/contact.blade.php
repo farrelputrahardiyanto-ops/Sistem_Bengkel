@@ -30,7 +30,7 @@
 
             <p class="text-muted mb-0 small small-md-normal">
                 Bengkel Mobil & Sekolah Setir Satria <br>
-                Jl. Contoh Alamat No. 123, Semarang, Jawa Tengah, Indonesia
+               Wates, Ngaliyan, Semarang, Jawa Tengah 50188
             </p>
 
         </div>

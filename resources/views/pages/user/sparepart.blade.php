@@ -68,9 +68,9 @@
     flex: 1;
 }
 
-.cart-btn{
+/* .cart-btn{
     width: 48px;
-}
+} */
 
 @media(max-width:576px){
 
@@ -101,13 +101,13 @@
                 <div class="bg-light p-3 rounded">
                     <h6>Filter</h6>
 
-                    <label class="mt-2">Price Range</label>
+                    <label class="mt-2">Range Harga</label>
                     <div class="d-flex gap-2">
                         <input type="number" name="min_price" class="form-control" placeholder="Min" value="{{ request('min_price') }}">
                         <input type="number" name="max_price" class="form-control" placeholder="Max" value="{{ request('max_price') }}">
                     </div>
 
-                    <label>Car Brands</label>
+                    <label>Merk Kendaraan</label>
                     <select name="brand_car" class="form-select mb-2">
                         <option value="">All</option>
                         @foreach($brands as $b)
@@ -117,7 +117,7 @@
                         @endforeach
                     </select>
 
-                    <label>Category</label>
+                    <label>Kategori</label>
                     <select name="car_type" class="form-select mb-2">
                         <option value="">All</option>
                         @foreach($types as $t)
@@ -127,7 +127,7 @@
                         @endforeach
                     </select>
 
-                    <label>Brand Spareparts</label>
+                    <label>Merk Spareparts</label>
                     <select name="brand_sparepart" class="form-select mb-2">
                         <option value="">All</option>
                         @foreach($spBrands as $sp)
@@ -200,35 +200,18 @@
                 {{-- HOVER BUTTON --}}
                 <div class="card-actions">
 
-                    <div class="d-flex ">
+                  <div class="d-flex justify-content-center align-items-center">
+    {{-- ADD TO CART --}}
+    <form action="{{ route('cart.add') }}" method="POST" class="w-100">
+        @csrf
+        <input type="hidden" name="sparepart_id" value="{{ $item->id }}">
 
-                        {{-- BUY --}}
-                        {{-- <a href="{{ route('sparepart.show', $item->id) }}"
-                           class="btn btn-warning buy-btn">
-
-                            Buy Now
-
-                        </a> --}}
-
-                        {{-- ADD TO CART --}}
-                        <form action="{{ route('cart.add') }}"
-                              method="POST">
-
-                            @csrf
-
-                            <input type="hidden"
-                                   name="sparepart_id"
-                                   value="{{ $item->id }}">
-
-                            <button class="btn btn-light cart-btn w-full ">
-
-                                <i class="bi bi-bag-plus"></i> 
-
-                            </button>
-
-                        </form>
-
-                    </div>
+        <button type="submit" class="btn btn-light w-100 d-flex justify-content-center align-items-center gap-2">
+            <i class="bi bi-bag-plus"></i>
+            <span>Tambahkan Ke Keranjang</span>
+        </button>
+    </form>
+</div>
 
                 </div>
 

@@ -28,7 +28,6 @@ class StoreCarModelRequest extends FormRequest
             'model_year' => 'required|integer',
             'img' => 'required|image|mimes:jpeg,png,jpg,gif,svg|max:2048',
             'transmission' => 'required|in:manual,matic',
-            'is_tutor_car' => 'required|boolean', 
         ];
     }
 }

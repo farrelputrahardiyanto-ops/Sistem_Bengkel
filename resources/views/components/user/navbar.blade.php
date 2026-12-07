@@ -108,7 +108,7 @@
             <ul class="dropdown-menu dropdown-menu-end shadow border-0">
 
                 <li class="px-3 py-2">
-                    <small class="text-muted">Signed in as</small><br>
+                    <small class="text-muted">Login Sebagai</small><br>
                     <strong>{{ auth()->user()->name }}</strong>
                 </li>
 
@@ -119,7 +119,7 @@
                         href="{{ route('profile.show') }}">
 
                         <i class="bi bi-person me-2"></i>
-                        My Profile
+                        Profil Saya
 
                     </a>
                 </li>

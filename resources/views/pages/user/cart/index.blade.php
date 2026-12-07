@@ -86,16 +86,16 @@
     <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
 
         <div>
-            <h3 class="fw-bold mb-1">My Cart</h3>
+            <h3 class="fw-bold mb-1">Keranjang Saya</h3>
             <small class="text-muted">
-                Review your spareparts before checkout
+                Periksa Barang Anda Sebelum Checkout
             </small>
         </div>
 
         <a href="{{ route('dashboard.sparepart.index') }}"
            class="btn btn-outline-dark rounded-pill px-4">
             <i class="bi bi-arrow-left me-1"></i>
-            Continue Shopping
+            Lanjut Belanja
         </a>
 
     </div>
@@ -232,7 +232,7 @@
                     <div class="card-body p-4">
 
                         <h5 class="fw-bold mb-4">
-                            Order Summary
+                            Ringkasan 
                         </h5>
 
                         <div class="d-flex justify-content-between mb-3">
@@ -250,11 +250,11 @@
                         <div class="d-flex justify-content-between mb-3">
 
                             <span class="text-muted">
-                                Shipping
+                                Pengiriman
                             </span>
 
                             <span class="text-success fw-semibold">
-                                Free
+                                Gratis
                             </span>
 
                         </div>
@@ -278,7 +278,7 @@
                             class="btn btn-warning w-100 checkout-btn">
 
                                 <i class="bi bi-credit-card me-2"></i>
-                                Proceed to Checkout
+                                 Checkout
 
                         </a>
 
@@ -306,17 +306,17 @@
                      class="mb-4">
 
                 <h4 class="fw-bold mb-2">
-                    Your cart is empty
+                    Keranjang Anda Kosong
                 </h4>
 
                 <p class="text-muted mb-4">
-                    Looks like you haven’t added any spareparts yet.
+                    
                 </p>
 
                 <a href="{{ route('dashboard.sparepart.index') }}"
                    class="btn btn-warning px-4 py-2 rounded-pill">
 
-                    Start Shopping
+                    Mulai Belanja
 
                 </a>
 

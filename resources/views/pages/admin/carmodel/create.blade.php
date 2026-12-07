@@ -49,14 +49,7 @@
                 </select>
             </div>
 
-            <div class="form-group mb-3">
-                <label for="">Tutor Car</label>
-                <select name="is_tutor_car" id="" class="form-select">
-                    <option value="0">No</option>
-                    <option value="1">Yes</option>
-                </select>
-            </div>
-        </div>
+           =
 
         <button class="btn btn-primary mb-3">Submit</button>
             </form>
