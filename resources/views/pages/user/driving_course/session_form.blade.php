@@ -396,7 +396,7 @@
                                                 <label for="car-{{ $car->id }}"
                                                        class="car-option-label">
 
-                                                    <img src="{{ $car->car->img ? asset('storage/'.$car->carmodel) : asset('images/no-car.png') }}"
+                                                    <img src="{{ $car->car->img ? asset('storage/carmodel/'.$car->carmodel) : asset('images/no-car.png') }}"
                                                          alt="{{ $car->car->brand->name }} {{ $car->car->name }}">
 
                                                     <div class="car-option-info">
