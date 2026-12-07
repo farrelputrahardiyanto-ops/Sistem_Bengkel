@@ -225,7 +225,7 @@
                             <small>Paket</small>
 
                             <h5>
-                                {{ ucfirst($userPackage->package->transmission_type) }}
+                                {{ ucfirst($userPackage->package->id) }}
                             </h5>
 
                         </div>
@@ -262,7 +262,7 @@
 
                         <div class="info-box">
 
-                            <small>Tutor Tersedia</small>
+                            <small>Instruktur Tersedia</small>
 
                             <h5>
                                 {{ $tutors->count() }} Orang
@@ -345,7 +345,7 @@
                                 <div class="col-md-6 mb-3">
 
                                     <label class="form-label">
-                                        Tutor
+                                        Instruktur
                                     </label>
 
                                     <select name="tutor_id"
@@ -353,7 +353,7 @@
                                             required>
 
                                         <option value="" selected disabled>
-                                            Pilih tutor
+                                            Pilih instruktur
                                         </option>
 
                                         @foreach($tutors as $tutor)

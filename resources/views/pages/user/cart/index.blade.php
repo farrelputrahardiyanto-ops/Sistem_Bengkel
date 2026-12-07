@@ -238,7 +238,7 @@
                         <div class="d-flex justify-content-between mb-3">
 
                             <span class="text-muted">
-                                Total Items
+                                Total Barang
                             </span>
 
                             <span class="fw-semibold">
@@ -249,13 +249,13 @@
 
                         <div class="d-flex justify-content-between mb-3">
 
-                            <span class="text-muted">
+                            {{-- <span class="text-muted">
                                 Pengiriman
                             </span>
 
                             <span class="text-success fw-semibold">
                                 Gratis
-                            </span>
+                            </span> --}}
 
                         </div>
 

@@ -157,7 +157,7 @@
         </a>
 
         <!-- REGISTER -->
-        <a href=""
+        <a href="{{route('register')}}"
            class="btn btn-warning rounded-pill px-4">
 
             Register    

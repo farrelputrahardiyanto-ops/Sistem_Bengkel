@@ -262,9 +262,9 @@
                         {{-- CAR --}}
                         <div class="mb-3">
 
-                            <small class="text-muted d-block">
+                            {{-- <small class="text-muted d-block">
                                 Car
-                            </small>
+                            </small> --}}
 
                             <h6 class="fw-bold mb-0">
 
@@ -277,9 +277,9 @@
                         {{-- TUTOR --}}
                         <div class="mb-4">
 
-                            <small class="text-muted d-block">
+                            {{-- <small class="text-muted d-block">
                                 Instructor
-                            </small>
+                            </small> --}}
 
                             <h6 class="fw-bold mb-0">
 
@@ -295,14 +295,14 @@
                             <div class="d-flex justify-content-between mb-2">
 
                                 <small class="text-muted">
-                                    Remaining Hours
+                                    Jam Tersisa
                                 </small>
 
                                 <small class="fw-semibold">
 
                                     {{ $item->remaining_hours }}
                                     /
-                                    {{ $item->package->total_hours }} Hours
+                                    {{ $item->package->total_hours }} Jam
 
                                 </small>
 
