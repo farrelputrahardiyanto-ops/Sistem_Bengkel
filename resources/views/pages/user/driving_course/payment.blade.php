@@ -7,11 +7,11 @@
     <div class="card border-0 shadow p-5">
 
         <h2 class="fw-bold">
-            Complete Payment
+            Selesaikan Pembayaran
         </h2>
 
         <p class="text-muted">
-            Driving Course Package
+            Paket Belajar Mengemudi
         </p>
 
         <hr>
@@ -23,7 +23,7 @@
         <button id="pay-button"
                 class="btn btn-warning btn-lg mt-4">
 
-            Pay Now
+            Bayar Sekarang
 
         </button>
 

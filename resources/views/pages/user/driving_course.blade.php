@@ -200,11 +200,11 @@
             <div>
 
                 <h2 class="fw-bold mb-1">
-                    My Driving Package
+                    Paket Saya
                 </h2>
 
                 <p class="text-muted mb-0">
-                    Continue your driving lessons
+                    Lanjutkan paket elajar mengemudi anda
                 </p>
 
             </div>
@@ -330,7 +330,7 @@
                             <a href="{{ route('driving.session.form', $item->id) }}"
                                class="btn btn-warning w-100 btn-package">
 
-                                Continue Session
+                                Lanjutkan Sesi
 
                             </a>
 
