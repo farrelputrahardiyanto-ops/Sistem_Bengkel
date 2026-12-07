@@ -204,7 +204,7 @@
                 </h2>
 
                 <p class="text-muted mb-0">
-                    Lanjutkan paket elajar mengemudi anda
+                    Lanjutkan paket Belajar mengemudi anda
                 </p>
 
             </div>
@@ -367,11 +367,11 @@
             <div>
 
                 <h2 class="fw-bold mb-1">
-                    Driving Session History
+                    Histori Sesi Belajar Mengemudi
                 </h2>
 
                 <p class="text-muted mb-0">
-                    All your submitted driving sessions
+                    Semua sesi yang terkirim
                 </p>
 
             </div>
@@ -419,7 +419,7 @@
                         <div class="mb-3">
 
                             <small class="text-muted d-block">
-                                Schedule
+                                Jadwal
                             </small>
 
                             <h6 class="fw-bold mb-0">
@@ -434,7 +434,7 @@
                         <div class="mb-3">
 
                             <small class="text-muted d-block">
-                                Car
+                                Mobil
                             </small>
 
                             <h6 class="fw-bold mb-0">
@@ -449,7 +449,7 @@
                         <div class="mb-3">
 
                             <small class="text-muted d-block">
-                                Instructor
+                                Instruktur
                             </small>
 
                             <h6 class="fw-bold mb-0">
