@@ -27,6 +27,6 @@ class CarModel extends Model
 
     public function cars()
     {
-        return $this->hasMany(ServiceCars::class, 'car_model_id');
+        return $this->hasMany(TutorCar::class, 'car_model_id');
     }
 }
