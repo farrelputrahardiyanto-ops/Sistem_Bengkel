@@ -520,8 +520,8 @@
                         <div class="register-right">
 
                             <p class="register-eyebrow">Daftar Sekarang</p>
-                            <h2 class="register-title">Buat Akun Baru ✨</h2>
-                            <p class="register-subtitle">Gratis selamanya. Daftar hanya butuh 1 menit.</p>
+                            <h2 class="register-title">Buat Akun Baru </h2>
+                            {{-- <p class="register-subtitle">Gratis selamanya. Daftar hanya butuh 1 menit.</p> --}}
 
                             <form action="{{ route('register.post') }}" method="POST" id="registerForm" novalidate>
 
@@ -549,7 +549,7 @@
 
                                 <!-- EMAIL -->
                                 <div class="mb-3">
-                                    <label class="form-label">Alamat Email</label>
+                                    <label class="form-label">Email</label>
                                     <div class="input-group {{ $errors->has('email') ? 'is-invalid' : '' }}">
                                         <span class="input-group-text">
                                             <i class="bi bi-envelope"></i>

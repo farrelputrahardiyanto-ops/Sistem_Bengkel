@@ -197,7 +197,9 @@
             font-size: 2rem;
             letter-spacing: -0.5px;
             color: #111;
-            margin-bottom: 8px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+            text-align: center;
         }
 
         .login-subtitle {
@@ -437,8 +439,8 @@
                         <div class="login-right">
 
                             
-                            <h2 class="login-title">Selamat Datang Kembali 👋</h2>
-                            <p class="login-subtitle">Masuk untuk mengakses akun dan pesanan kamu.</p>
+                            <h2 class="login-title">Login</h2>
+                            {{-- <p class="login-subtitle">Masuk untuk mengakses akun dan pesanan kamu.</p> --}}
 
                             <form action="{{ route('login.post') }}" method="POST">
 
@@ -446,7 +448,7 @@
 
                                 <!-- EMAIL -->
                                 <div class="mb-3">
-                                    <label class="form-label">Alamat Email</label>
+                                    <label class="form-label">Email</label>
                                     <div class="input-group">
                                         <span class="input-group-text">
                                             <i class="bi bi-envelope"></i>

@@ -200,15 +200,15 @@
                 {{-- HOVER BUTTON --}}
                 <div class="card-actions">
 
-                    <div class="d-flex gap-2">
+                    <div class="d-flex ">
 
                         {{-- BUY --}}
-                        <a href="{{ route('sparepart.show', $item->id) }}"
+                        {{-- <a href="{{ route('sparepart.show', $item->id) }}"
                            class="btn btn-warning buy-btn">
 
                             Buy Now
 
-                        </a>
+                        </a> --}}
 
                         {{-- ADD TO CART --}}
                         <form action="{{ route('cart.add') }}"
@@ -220,9 +220,9 @@
                                    name="sparepart_id"
                                    value="{{ $item->id }}">
 
-                            <button class="btn btn-light cart-btn">
+                            <button class="btn btn-light cart-btn w-full ">
 
-                                <i class="bi bi-bag-plus"></i>
+                                <i class="bi bi-bag-plus"></i> 
 
                             </button>
 
